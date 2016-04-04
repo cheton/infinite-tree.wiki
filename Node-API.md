@@ -1,5 +1,3 @@
-## Node API
-
 #### getChildAt(index)
 Gets a child node at the specified index.
 
