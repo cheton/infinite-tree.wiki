@@ -9,7 +9,7 @@ Inserts a new child node to a parent node at the specified index.
 
 ##### Arguments
 1. newNode <i>(Object)</i>: The new child node.
-2. index <i>(number)</i>: The 0-based index of where to insert the child node. Defaults to 0 if the number is negative.
+2. index <i>(number)</i>: The 0-based index of where to insert the child node. Defaults to 0 for negative index.
 3. parentNode <i>(Node)</i>: The Node object that defines the parent node.
 
 ##### Returns
