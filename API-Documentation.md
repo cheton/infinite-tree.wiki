@@ -268,7 +268,7 @@ Serializes the current state of a node to a JSON string.
 ```
 
 #### update()
-Updates the tree with new data.
+Updates the tree.
 
 ##### Example
 ```js
