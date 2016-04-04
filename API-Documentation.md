@@ -101,6 +101,16 @@ Gets a node by its unique id. This assumes that you have given the nodes in the 
 ```js
 ```
 
+#### getOpenNodes()
+Gets an array of open nodes.
+
+##### Returns
+<i>(Array)</i>: Returns an array of Node objects containing open nodes.
+
+##### Example
+```js
+```
+
 #### getRootNode()
 
 ##### Returns
@@ -114,16 +124,6 @@ Gets a node by its unique id. This assumes that you have given the nodes in the 
 
 ##### Returns
 <i>(Node)</i>: Returns the selected node, or <i>null</i> if not selected.
-
-##### Example
-```js
-```
-
-#### getOpenNodes()
-Gets an array of open nodes.
-
-##### Returns
-<i>(Array)</i>: Returns an array of open nodes.
 
 ##### Example
 ```js
@@ -268,7 +268,7 @@ Serializes the current state of a node to a JSON string.
 ```
 
 #### update()
-Updates list with new data.
+Updates the tree with new data.
 
 ##### Example
 ```js
