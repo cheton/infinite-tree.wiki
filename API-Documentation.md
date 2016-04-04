@@ -56,7 +56,7 @@ Flattens all child nodes of a parent node.
 1. parentNode <i>(Node)</i>: The Node object that defines the parent node.
 
 ##### Returns
-<i>(Array)</i>: Returns a flattened list of child nodes, not including the parent node.
+<i>(Array)</i>: Returns an array of Node objects containing all the child nodes of the parent node.
 
 ##### Example
 ```js
@@ -69,7 +69,7 @@ Flattens a node.
 1. node <i>(Node)</i>: The Node object.
 
 ##### Returns
-<i>(Array)</i>: Returns a flattened list of nodes.
+<i>(Array)</i>: Returns a flattened list of Node objects.
 
 ##### Example
 ```js
@@ -82,7 +82,7 @@ Gets a list of child nodes.
 1. parentNode <i>(Node)</i>: The Node object that defines the parent node. If <i>null</i> or <i>undefined</i>, returns a list of top level nodes.
 
 ##### Returns
-<i>(Array)</i>: Returns an array of child nodes.
+<i>(Array)</i>: Returns an array of Node objects containing all the child nodes of the parent node.
 
 ##### Example
 ```js
@@ -95,7 +95,7 @@ Gets a node by its unique id. This assumes that you have given the nodes in the 
 1. id <i>(number|string)</i>: An unique node id. A <i>null</i> value will be returned if the id doesn't match.
 
 ##### Returns
-<i>(string)</i>: Returns a node the matches the id, <i>null</i> otherwise.
+<i>(Node)</i>: Returns a Node object that matches the id, <i>null</i> otherwise.
 
 ##### Example
 ```js
