@@ -148,7 +148,7 @@ Inserts the specified node before the reference node.
 
 ##### Arguments
 1. newNode <i>(Object)</i>: The new sibling node.
-2. referenceNode <i>(Node)</i>: The Node object that defines the reference node
+2. referenceNode <i>(Node)</i>: The Node object that defines the reference node.
 
 ##### Returns
 <i>(boolean)</i>: Returns <i>true</i> on success, <i>false</i> otherwise.
