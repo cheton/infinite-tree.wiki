@@ -2,10 +2,14 @@
 
 #### addChildNodeAt(newNode, index, parentNode)
 Inserts a new child node to a parent node at the specified index.
+* If the parent is <i>null</i> or <i>undefined</i>, inserts the child at the specified index in the top-level.
+* If the parent has children, the method adds the child to it at the specified index.
+* If the parent does not have children, the method adds the child to the parent.
+* If the index value is greater than or equal to the number of children in the parent, the method adds the child at the end of the children.
 
 ##### Arguments
 1. newNode <i>(Object)</i>: The new child node.
-2. index <i>(number)</i>: The 0-based index of where to insert the child node. Defaults to 0.
+2. index <i>(number)</i>: The 0-based index of where to insert the child node. Defaults to 0 if the number is negative.
 3. parentNode <i>(Node)</i>: The Node object that defines the parent node.
 
 ##### Returns
@@ -17,6 +21,9 @@ Inserts a new child node to a parent node at the specified index.
 
 #### appendChildNode(newNode, parentNode) 
 Adds a node to the end of the list of children of a specified parent node.
+* If the parent is <i>null</i> or <i>undefined</i>, inserts the child at the specified index in the top-level.
+* If the parent has children, the method adds the child as the last child.
+* If the parent does not have children, the method adds the child to the parent.
 
 ##### Arguments
 1. newNode <i>(Object)</i>: The new child node.
