@@ -1,4 +1,4 @@
-## API
+## Tree API
 
 #### addChildNodeAt(newNode, index, parentNode)
 Inserts a new child node to a parent node at the specified index.
