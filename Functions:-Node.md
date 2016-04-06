@@ -9,6 +9,8 @@
 * [hasChildren](https://github.com/cheton/infinite-tree/wiki/Functions:-Node#haschildren#)
 * [isLastChild](https://github.com/cheton/infinite-tree/wiki/Functions:-Node#islastchild)
 
+***
+
 #### getChildAt(index)
 Gets a child node at the specified index.
 
