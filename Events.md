@@ -1,17 +1,60 @@
-##### update
+#### update
 Triggered when the tree is updated.
 
-##### openNode
+##### Example
+```js
+tree.on('update', function() {
+});
+```
+
+#### openNode
 Fired when a node is opened.
 
-##### closeNode
+##### Example
+```js
+tree.on('openNode', function(node) {
+    console.log(node);
+    // → Node {}
+});
+```
+#### closeNode
 Fired when a node is closed.
 
-##### selectNode
+##### Example
+```js
+tree.on('closeNode', function(node) {
+    console.log(node);
+    // → Node {}
+});
+```
+#### selectNode
 Fired when a node is selected or deselected.
 
-##### dropNode
-Fired when a node has dropped.
+##### Example
+```js
+tree.on('selectNode', function(node) {
+    console.log(node);
+    // → Node {} (selected)
+    // → null (deselected)
+});
+```
+#### dropNode
+Fired when a draggable element is dropped on a node.
 
-##### scrollProgress
+##### Example
+```js
+tree.on('dropNode', function(node, evt) {
+    var source = e.dataTransfer.getData('text');
+    console.log('Dropped an element ' + source + ' to ' + node.label);
+});
+```
+#### scrollProgress
 Triggered when the tree is scrolling.
+
+##### Example
+```js
+tree.on('scrollProgress', function(progress) {
+    console.log(progress);
+    // → 0-100
+});
+```
