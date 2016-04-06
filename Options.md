@@ -2,10 +2,11 @@ Below are the configuration options with their default values:
 ```js
 {
     autoOpen: false,
-    data: []
+    data: [],
     droppable: false,
     el: null,
     rowRenderer: defaultRowRenderer,
+    selectable: true
 }
 ```
 
@@ -65,3 +66,9 @@ function (node, treeOptions) {
 ```
 
 Find a more advanced example at [examples/renderer.js](https://github.com/cheton/infinite-tree/blob/master/examples/renderer.js).
+
+#### selectable
+
+Type: `boolean` Default: `true`
+
+Make tree nodes selectable.
