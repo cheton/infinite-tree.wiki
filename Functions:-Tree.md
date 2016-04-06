@@ -1,3 +1,31 @@
+### Index
+* [addChildNodeAt](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#addchildnodeatnewnode-index-parentnode)
+* [appendChildNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#appendchildnodenewnode-parentnode)
+* [clear](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#clear)
+* [closeNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#closenodenode)
+* [flattenChildNodes](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#flattenchildnodesparentnode)
+* [flattenNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#flattennodenode)
+* [getChildNodes](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#getchildnodesparentnode)
+* [getNodeById](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#getnodebyidid)
+* [getOpenNodes](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#getopennodes)
+* [getRootNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#getrootnode)
+* [getSelectedNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#getselectednode)
+* [insertNodeAfter](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#insertnodeafternewnode-referencenode)
+* [insertNodeBefore](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#insertnodebeforenewnode-referencenode)
+* [loadData](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#loaddatadata)
+* [openNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#opennodenode)
+* [removeChildNodes](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#removechildnodesparentnode)
+* [removeNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#removenodenode)
+* [scrollToNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#scrolltonodenode)
+* [scrollTop](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#scrolltopvalue)
+* [selectNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#selectnodenode)
+* [toggleNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#togglenodenode)
+* [toString](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#tostringnode)
+* [update](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#update)
+* [updateNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#updatenodenode-data)
+
+***
+
 #### addChildNodeAt(newNode, index, parentNode)
 Inserts a new child node to a parent node at the specified index.
 * If the parent is <i>null</i> or <i>undefined</i>, inserts the child at the specified index in the top-level.
