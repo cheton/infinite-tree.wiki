@@ -1,0 +1,1 @@
+Supports for Chrome, Firefox, Safari, Opera, Microsoft Edge, and Internet Explorer versions 9, 10, and 11.
