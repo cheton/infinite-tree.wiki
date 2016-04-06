@@ -37,6 +37,11 @@ Type: `boolean` Default: `false`
 
 Make tree nodes droppable.
 
+If you're not using the [defaultRowRenderer](https://github.com/cheton/infinite-tree/blob/master/src/renderer.js), you have to add the attribute `droppable="true"` for a droppable tree item element in your [rowRenderer](https://github.com/cheton/infinite-tree/wiki/Options/#rowrenderer) function, like so:
+```html
+<div aria-id="<node-id>" class="tree-item" droppable="true">...</div>
+```
+
 #### el
 
 Type: `DOMElement` Default: `null`
