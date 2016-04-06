@@ -7,6 +7,7 @@
 * [update](https://github.com/cheton/infinite-tree/wiki/Events#update)
 
 ***
+
 #### closeNode
 Fired when a node is closed.
 
