@@ -1,3 +1,14 @@
+### Index
+* [getChildAt](https://github.com/cheton/infinite-tree/wiki/Functions:-Node/#getchildatindex)
+* [getChildren](https://github.com/cheton/infinite-tree/wiki/Functions:-Node/#)
+* [getFirstChild](https://github.com/cheton/infinite-tree/wiki/Functions:-Node/#)
+* [getLastChild](https://github.com/cheton/infinite-tree/wiki/Functions:-Node/#)
+* [getNextSibling](https://github.com/cheton/infinite-tree/wiki/Functions:-Node/#)
+* [getParent](https://github.com/cheton/infinite-tree/wiki/Functions:-Node/#)
+* [getPreviousSibling](https://github.com/cheton/infinite-tree/wiki/Functions:-Node/#)
+* [hasChildren](https://github.com/cheton/infinite-tree/wiki/Functions:-Node/#)
+* [isLastChild](https://github.com/cheton/infinite-tree/wiki/Functions:-Node/#)
+
 #### getChildAt(index)
 Gets a child node at the specified index.
 
