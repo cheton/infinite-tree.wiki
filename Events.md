@@ -1,4 +1,4 @@
-## Index
+### Index
 * [closeNode](https://github.com/cheton/infinite-tree/wiki/Events#closenode)
 * [dropNode](https://github.com/cheton/infinite-tree/wiki/Events#dropnode)
 * [openNode](https://github.com/cheton/infinite-tree/wiki/Events#opennode)
