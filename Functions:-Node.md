@@ -1,13 +1,13 @@
 ### Index
 * [getChildAt](https://github.com/cheton/infinite-tree/wiki/Functions:-Node/#getchildatindex)
-* [getChildren](https://github.com/cheton/infinite-tree/wiki/Functions:-Node/#)
-* [getFirstChild](https://github.com/cheton/infinite-tree/wiki/Functions:-Node/#)
-* [getLastChild](https://github.com/cheton/infinite-tree/wiki/Functions:-Node/#)
-* [getNextSibling](https://github.com/cheton/infinite-tree/wiki/Functions:-Node/#)
-* [getParent](https://github.com/cheton/infinite-tree/wiki/Functions:-Node/#)
-* [getPreviousSibling](https://github.com/cheton/infinite-tree/wiki/Functions:-Node/#)
-* [hasChildren](https://github.com/cheton/infinite-tree/wiki/Functions:-Node/#)
-* [isLastChild](https://github.com/cheton/infinite-tree/wiki/Functions:-Node/#)
+* [getChildren](https://github.com/cheton/infinite-tree/wiki/Functions:-Node#getchildren)
+* [getFirstChild](https://github.com/cheton/infinite-tree/wiki/Functions:-Node#getfirstchild)
+* [getLastChild](https://github.com/cheton/infinite-tree/wiki/Functions:-Node#getlastchild)
+* [getNextSibling](https://github.com/cheton/infinite-tree/wiki/Functions:-Node#getnextsibling)
+* [getParent](https://github.com/cheton/infinite-tree/wiki/Functions:-Node#getparent)
+* [getPreviousSibling](https://github.com/cheton/infinite-tree/wiki/Functions:-Node#getprevioussibling)
+* [hasChildren](https://github.com/cheton/infinite-tree/wiki/Functions:-Node#haschildren#)
+* [isLastChild](https://github.com/cheton/infinite-tree/wiki/Functions:-Node#islastchild)
 
 #### getChildAt(index)
 Gets a child node at the specified index.
