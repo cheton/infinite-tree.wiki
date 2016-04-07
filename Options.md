@@ -124,7 +124,7 @@ var tree = new InfiniteTree({
     selectable: true,
     shouldSelectNode: function(node) {
         if (!node || (node === tree.getSelectedNode())) {
-            return false; // Return false to prevent from deselection
+            return false; // Prevent from deselecting the current node
         }
         return true;
     }
