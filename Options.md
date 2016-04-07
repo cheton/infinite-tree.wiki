@@ -189,7 +189,7 @@ Provides a function to determine if a node can be selected or deselected. The fu
 1. node <i>(Node)</i>: The Node object.
 
 ##### Returns
-<i>(boolean)</i>: Returns <i>true</i> to select or deselect node, else <i>false</i>.
+<i>(boolean)</i>: Returns <i>true</i> to select or deselect a node, else <i>false</i>.
 
 ##### Example
 ```js
