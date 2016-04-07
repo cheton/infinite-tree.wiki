@@ -13,11 +13,12 @@ Below are the configuration options with their default values:
 ```
 
 #### autoOpen
-Since: 0.1.0
-
 Type: `boolean` Default: <i>false</i>
 
 Sets to <i>true</i> to open all nodes.
+
+##### Since
+0.1.0
 
 ##### Example
 ```js
@@ -28,9 +29,10 @@ var tree = new InfiniteTree({
 ```
 
 #### data
-Since: 0.1.0
-
 Type: `Object` or `Array` Default: []
+
+##### Since
+0.1.0
 
 ##### Example
 ```js
@@ -47,11 +49,12 @@ var tree = new InfiniteTree({
 ```
 
 #### droppable
-Since: 0.6.0
-
 Type: `boolean` Default: <i>false</i>
 
 Makes tree nodes droppable.
+
+##### Since
+0.6.0
 
 ##### Example
 ```js
@@ -67,11 +70,12 @@ If you're not using the [defaultRowRenderer](https://github.com/cheton/infinite-
 ```
 
 #### el
-Since: 0.1.0
-
 Type: `DOMElement` Default: <i>null</i>
 
 The DOM element for rendering a tree.
+
+##### Since
+0.1.0
 
 ##### Example
 ```js
@@ -80,11 +84,12 @@ var tree = new InfiniteTree({
 });
 ```
 #### loadNodes
-Since: 0.7.0
-
 Type: `Function` Default: null
 
 Loads nodes on demand.
+
+##### Since
+0.7.0
 
 ##### Arguments
 1. parentNode <i>(Node)</i>: The Node object that defines the parent node.
@@ -120,11 +125,12 @@ var tree = new InfiniteTree({
 ```
 
 #### rowRenderer
-Since: 0.1.2
-
 Type: `Function` Default: [defaultRowRenderer](https://github.com/cheton/infinite-tree/blob/master/src/renderer.js)
 
 A custom row renderer that returns a HTML string.
+
+##### Since
+0.1.2
 
 ##### Arguments
 1. node <i>(Node)</i>: The Node object.
@@ -155,11 +161,12 @@ var tree = new InfiniteTree({
 Find a more advanced example at [examples/renderer.js](https://github.com/cheton/infinite-tree/blob/master/examples/renderer.js).
 
 #### selectable
-Since: 0.6.0
-
 Type: `boolean` Default: <i>true</i>
 
 Makes tree nodes selectable.
+
+##### Since
+0.6.0
 
 ##### Example
 Turn off selection of nodes.
@@ -171,14 +178,18 @@ var tree = new InfiniteTree({
 ```
 
 #### shouldSelectNode
-Since: 0.6.3
-
 Type: `Function` Default: <i>null</i>
 
 Provides a function to determine if a node can be selected or deselected. The function must return <i>true</i> or <i>false</i>. For this to work, the option `selectable` must be <i>true</i>.
 
+##### Since
+0.6.3
+
 ##### Arguments
 1. node <i>(Node)</i>: The Node object.
+
+##### Returns
+<i>(boolean)</i>: Returns <i>true</i> to select or deselect node, else <i>false</i>.
 
 ##### Example
 ```js
