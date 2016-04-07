@@ -7,21 +7,19 @@ Below are the configuration options with their default values:
     el: null,
     rowRenderer: defaultRowRenderer,
     selectable: true,
-    shouldSelectNode: function() {
-        return this.options.selectable;
-    }
+    shouldSelectNode: null
 }
 ```
 
 #### autoOpen
 
-Type: `boolean` Default: `false`
+Type: `boolean` Default: <i>false</i>
 
-Set to `true` to open all nodes.
+Set to <i>true</i> to open all nodes.
 
 #### data
 
-Type: `Object` or `Array` Default: `[]`
+Type: `Object` or `Array` Default: []
 
 Define a tree node structure like so:
 ```js
@@ -36,7 +34,7 @@ Define a tree node structure like so:
 
 #### droppable
 
-Type: `boolean` Default: `false`
+Type: `boolean` Default: <i>false</i>
 
 Make tree nodes droppable.
 
@@ -47,7 +45,7 @@ If you're not using the [defaultRowRenderer](https://github.com/cheton/infinite-
 
 #### el
 
-Type: `DOMElement` Default: `null`
+Type: `DOMElement` Default: <i>null</i>
 
 The DOM element for rendering a tree.
 
@@ -77,15 +75,15 @@ Find a more advanced example at [examples/renderer.js](https://github.com/cheton
 
 #### selectable
 
-Type: `boolean` Default: `true`
+Type: `boolean` Default: <i>true</i>
 
 Make tree nodes selectable.
 
 #### shouldSelectNode
 
-Type: `Function`
+Type: `Function` Default: <i>null</i>
 
-You can provide a function to determine if a node can be selected or deselected. The function must return `true` or `false`. For this to work, the option `selectable` must be `true`.
+You can provide a function to determine if a node can be selected or deselected. The function must return <i>true</i> or <i>false</i>. For this to work, the option `selectable` must be <i>true</i>.
 
 ```js
 var tree = new InfiniteTree({
