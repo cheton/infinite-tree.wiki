@@ -1,6 +1,5 @@
 ### Index
-* [addChildNodeAt](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#addchildnodeatnewnode-index-parentnode)
-* [addChildNodes](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#addchildnodesnewnodes-parentnode)
+* [addChildNodes](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#addchildnodesnewnodes-index-parentnode)
 * [appendChildNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#appendchildnodenewnode-parentnode)
 * [clear](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#clear)
 * [closeNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#closenodenode)
@@ -27,31 +26,13 @@
 
 ***
 
-#### addChildNodeAt(newNode, index, parentNode)
-Inserts a new child node to a parent node at the specified index.
-* If the parent is <i>null</i> or <i>undefined</i>, inserts the child at the specified index in the top-level.
-* If the parent has children, the method adds the child to it at the specified index.
-* If the parent does not have children, the method adds the child to the parent.
-* If the index value is greater than or equal to the number of children in the parent, the method adds the child at the end of the children.
-
-##### Arguments
-1. newNode <i>(Object)</i>: The new child node.
-2. index <i>(number)</i>: The 0-based index of where to insert the child node. Defaults to 0 for negative index.
-3. parentNode <i>(Node)</i>: The Node object that defines the parent node.
-
-##### Returns
-<i>(boolean)</i>: Returns <i>true</i> on success, <i>false</i> otherwise.
-
-##### Example
-```js
-```
-
-#### addChildNodes(newNodes, parentNode) 
-Adds an array of new child nodes to the end of the list of children of a specified parent node.
+#### addChildNodes(newNodes[[, index], parentNode]) 
+Adds an array of new child nodes to a parent node at the specified index.
 
 ##### Arguments
 1. newNodes <i>(Array)</i>: An array of new child nodes.
-2. parentNode <i>(Node)</i>: The Node object that defines the parent node.
+2. [index] <i>(number)</i>: The 0-based index of where to insert the child node.
+3. [parentNode] <i>(Node)</i>: The Node object that defines the parent node.
 
 ##### Returns
 <i>(boolean)</i>: Returns <i>true</i> on success, <i>false</i> otherwise.
