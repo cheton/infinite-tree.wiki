@@ -69,6 +69,7 @@ The DOM element for rendering a tree.
 var tree = new InfiniteTree({
     el: document.querySelector('#tree')
 });
+```
 
 #### rowRenderer
 
@@ -76,10 +77,9 @@ Type: `Function` Default: [defaultRowRenderer](https://github.com/cheton/infinit
 
 A custom row renderer that returns a HTML string. An example of minimum setup is shown as below, the `aria-id` attribute is required.
 ```js
-```js
 var tree = new InfiniteTree({
     el: document.querySelector('#tree'),
-    rowRenderer: function (node, treeOptions) {
+    rowRenderer: function(node, treeOptions) {
         var state = node.state;
         // Check node state
         var html = [
