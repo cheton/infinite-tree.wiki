@@ -28,7 +28,6 @@ var tree = new InfiniteTree({
 
 Type: `Object` or `Array` Default: []
 
-Example:
 ```js
 var tree = new InfiniteTree({
     el: document.querySelector('#tree'),
