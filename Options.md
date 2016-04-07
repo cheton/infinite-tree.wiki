@@ -90,9 +90,8 @@ var tree = new InfiniteTree({
     el: document.querySelector('#tree'),
     selectable: true,
     shouldSelectNode: function(node) {
-        if (node && (node === tree.getSelectedNode())) {
-            // Prevent from deselecting the current selected node
-            return false;
+        if (!node || (node === tree.getSelectedNode())) {
+            return false; // Return false to prevent from deselection
         }
         return true;
     }
