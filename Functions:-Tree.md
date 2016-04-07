@@ -26,7 +26,7 @@
 
 ***
 
-#### addChildNodes(newNodes[[, index], parentNode]) 
+#### addChildNodes(newNodes, [index], [parentNode]) 
 Adds an array of new child nodes to a parent node at the specified index.
 
 ##### Arguments
