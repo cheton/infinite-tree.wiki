@@ -1,6 +1,6 @@
 ### Index
 * [addChildNodeAt](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#addchildnodeatnewnode-index-parentnode)
-* [addChildNodes]()
+* [addChildNodes](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#addchildnodesnewnodes-parentnode)
 * [appendChildNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#appendchildnodenewnode-parentnode)
 * [clear](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#clear)
 * [closeNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#closenodenode)
