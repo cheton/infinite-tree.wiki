@@ -65,26 +65,35 @@ Type: `DOMElement` Default: <i>null</i>
 
 The DOM element for rendering a tree.
 
+```js
+var tree = new InfiniteTree({
+    el: document.querySelector('#tree')
+});
+
 #### rowRenderer
 
 Type: `Function` Default: [defaultRowRenderer](https://github.com/cheton/infinite-tree/blob/master/src/renderer.js)
 
 A custom row renderer that returns a HTML string. An example of minimum setup is shown as below, the `aria-id` attribute is required.
 ```js
-function (node, treeOptions) {
-    var state = node.state;
-    // Check node state
-    var html = [
-        '<div aria-id=' + JSON.stringify(node.id) + ' class="tree-item tree-selected" droppable="' + treeOptions.droppable + '">',
-        '   <div class="tree-node">',
-        '       <a class="tree-toggler tree-toggler-closed">►</a>',
-        '       <span class="tree-title">' + node.label + '</span>',
-        '   </div>',
-        '</div>',
-        ''
-    ].join('\r\n');
-    return html;
-}
+```js
+var tree = new InfiniteTree({
+    el: document.querySelector('#tree'),
+    rowRenderer: function (node, treeOptions) {
+        var state = node.state;
+        // Check node state
+        var html = [
+            '<div aria-id=' + JSON.stringify(node.id) + ' class="tree-item tree-selected" droppable="' + treeOptions.droppable + '">',
+            '   <div class="tree-node">',
+            '       <a class="tree-toggler tree-toggler-closed">►</a>',
+            '       <span class="tree-title">' + node.label + '</span>',
+            '   </div>',
+            '</div>',
+            ''
+        ].join('\r\n');
+        return html;
+    }
+});
 ```
 
 Find a more advanced example at [examples/renderer.js](https://github.com/cheton/infinite-tree/blob/master/examples/renderer.js).
