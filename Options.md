@@ -17,19 +17,29 @@ Type: `boolean` Default: <i>false</i>
 
 Set to <i>true</i> to open all nodes.
 
+```js
+var tree = new InfiniteTree({
+    el: document.querySelector('#tree'),
+    autoOpen: true
+});
+```
+
 #### data
 
 Type: `Object` or `Array` Default: []
 
-Define a tree node structure like so:
+Example:
 ```js
-[
-    { // node
-        id: '<unique-node-id>', // Required
-        label: 'Node Label', // Required
-        children: [] // Optional
-    }
-]
+var tree = new InfiniteTree({
+    el: document.querySelector('#tree'),
+    data: [
+        { // node
+            id: '<unique-node-id>', // Required
+            label: 'Node Label', // Required
+            children: [] // Optional
+        }
+    ]
+});
 ```
 
 #### droppable
@@ -37,6 +47,13 @@ Define a tree node structure like so:
 Type: `boolean` Default: <i>false</i>
 
 Make tree nodes droppable.
+
+```js
+var tree = new InfiniteTree({
+    el: document.querySelector('#tree'),
+    droppable: true
+});
+```
 
 If you're not using the [defaultRowRenderer](https://github.com/cheton/infinite-tree/blob/master/src/renderer.js), you have to add the attribute `droppable="true"` for a droppable tree item element in your [rowRenderer](https://github.com/cheton/infinite-tree/wiki/Options/#rowrenderer) function, like so:
 ```html
@@ -78,6 +95,14 @@ Find a more advanced example at [examples/renderer.js](https://github.com/cheton
 Type: `boolean` Default: <i>true</i>
 
 Make tree nodes selectable.
+
+Example: Turn off selection of nodes.
+```js
+var tree = new InfiniteTree({
+    el: document.querySelector('#tree'),
+    selectable: false
+});
+```
 
 #### shouldSelectNode
 
