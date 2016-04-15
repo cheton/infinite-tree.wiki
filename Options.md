@@ -133,7 +133,7 @@ var tree = new InfiniteTree({
     data: [
         { // node
             id: '<unique-node-id>', // Required
-            label: 'Node Label', // Required
+            name: 'Node 0',
             loadOnDemand: true // Set loadOnDemand to true if you want to load child nodes on demand
         }
     ],
@@ -141,11 +141,11 @@ var tree = new InfiniteTree({
         var nodes = [
             {
                 id: 'node1',
-                label: 'Node 1'
+                name: 'Node 1'
             },
             {
                 id: 'node2',
-                label: 'Node 2'
+                name: 'Node 2'
             }
         ];
         setTimeout(function() {
