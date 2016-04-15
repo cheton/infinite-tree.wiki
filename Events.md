@@ -1,15 +1,18 @@
 ### Index
 * [closeNode](https://github.com/cheton/infinite-tree/wiki/Events#closenode)
+* [contentDidUpdate](https://github.com/cheton/infinite-tree/wiki/Events#contentDidUpdate)
+* [contentWillUpdate](https://github.com/cheton/infinite-tree/wiki/Events#contentWillUpdate)
 * [dropNode](https://github.com/cheton/infinite-tree/wiki/Events#dropnode)
 * [openNode](https://github.com/cheton/infinite-tree/wiki/Events#opennode)
-* [scrollProgress](https://github.com/cheton/infinite-tree/wiki/Events#scrollprogress)
 * [selectNode](https://github.com/cheton/infinite-tree/wiki/Events#selectnode)
-* [update](https://github.com/cheton/infinite-tree/wiki/Events#update)
 
 ***
 
 #### closeNode
 Fired when a node is closed.
+
+##### Since
+0.2.0
 
 ##### Example
 ```js
@@ -19,8 +22,35 @@ tree.on('closeNode', function(node) {
 });
 ```
 
+#### contentDidUpdate
+Triggered when the tree is updated.
+
+##### Since
+0.9.0
+
+##### Example
+```js
+tree.on('contentWillUpdate', function() {
+});
+```
+
+#### contentWillUpdate
+Triggered before updating the tree.
+
+##### Since
+0.9.0
+
+##### Example
+```js
+tree.on('contentWillUpdate', function() {
+});
+```
+
 #### dropNode
 Fired when a draggable element is dropped on a node.
+
+##### Since
+0.6.0
 
 ##### Example
 ```js
@@ -33,6 +63,9 @@ tree.on('dropNode', function(node, evt) {
 #### openNode
 Fired when a node is opened.
 
+##### Since
+0.2.0
+
 ##### Example
 ```js
 tree.on('openNode', function(node) {
@@ -41,19 +74,11 @@ tree.on('openNode', function(node) {
 });
 ```
 
-#### scrollProgress
-Triggered when the tree is scrolling.
-
-##### Example
-```js
-tree.on('scrollProgress', function(progress) {
-    console.log(progress);
-    // → 0-100
-});
-```
-
 #### selectNode
 Fired when a node is selected or deselected.
+
+##### Since
+0.2.0
 
 ##### Example
 ```js
@@ -61,14 +86,5 @@ tree.on('selectNode', function(node) {
     console.log(node);
     // → Node {} (selected)
     // → null (deselected)
-});
-```
-
-#### update
-Triggered when the tree is updated.
-
-##### Example
-```js
-tree.on('update', function() {
 });
 ```
