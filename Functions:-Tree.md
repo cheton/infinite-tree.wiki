@@ -248,10 +248,10 @@ Sets the current scroll position to this node.
 ```js
 ```
 
-#### scrollTop(value)
+#### scrollTop([value])
 
 ##### Arguments
-1. value <i>(number)</i>: An integer that indicates the new position to set the scroll bar to.
+1. [value] <i>(number)</i>: If the value is specified, indicates the new position to set the scroll bar to.
 
 ##### Returns
 <i>(number)</i>: Returns the vertical scroll position.
