@@ -30,7 +30,7 @@ Triggered when the tree is updated.
 
 ##### Example
 ```js
-tree.on('contentWillUpdate', function() {
+tree.on('contentDidUpdate', function() {
 });
 ```
 
@@ -84,7 +84,7 @@ Fired when a node is selected or deselected.
 ```js
 tree.on('selectNode', function(node) {
     console.log(node);
-    // → Node {} (selected)
-    // → null (deselected)
+    // → Node {} (The selected node)
+    // → null (No nodes selected)
 });
 ```
