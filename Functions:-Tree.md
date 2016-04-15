@@ -242,7 +242,7 @@ Sets the current scroll position to this node.
 1. node <i>(Node)</i>: The Node object.
 
 ##### Returns
-<i>(number)</i>: Returns the vertical scroll position, or -1 on error.
+<i>(boolean)</i>: Returns <i>true</i> on success, <i>false</i> otherwise.
 
 ##### Example
 ```js
