@@ -1,7 +1,7 @@
 ### Index
 * [closeNode](https://github.com/cheton/infinite-tree/wiki/Events#closenode)
-* [contentDidUpdate](https://github.com/cheton/infinite-tree/wiki/Events#contentDidUpdate)
-* [contentWillUpdate](https://github.com/cheton/infinite-tree/wiki/Events#contentWillUpdate)
+* [contentDidUpdate](https://github.com/cheton/infinite-tree/wiki/Events#contentdidupdate)
+* [contentWillUpdate](https://github.com/cheton/infinite-tree/wiki/Events#contentwillupdate)
 * [dropNode](https://github.com/cheton/infinite-tree/wiki/Events#dropnode)
 * [openNode](https://github.com/cheton/infinite-tree/wiki/Events#opennode)
 * [selectNode](https://github.com/cheton/infinite-tree/wiki/Events#selectnode)
