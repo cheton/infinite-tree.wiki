@@ -161,11 +161,25 @@ Type: `string` Default: <i>"infinite-tree-no-data"</i>
 ##### Since
 0.9.0
 
+##### Example
+```js
+var tree = new InfiniteTree({
+    noDataClass: 'empty-content'
+});
+```
+
 #### noDataText
 Type: `string` Default: <i>"No data"</i>
 
 ##### Since
 0.9.0
+
+##### Example
+```js
+var tree = new InfiniteTree({
+    noDataText: 'No Data Available'
+});
+```
 
 #### rowRenderer
 Type: `Function` Default: <i>[defaultRowRenderer](https://github.com/cheton/infinite-tree/blob/master/src/renderer.js)</i>
