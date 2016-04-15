@@ -3,9 +3,13 @@ Below are the configuration options with their default values:
 {
     autoOpen: false,
     data: [],
+    dragoverClass: 'dragover',
     droppable: false,
     el: null,
+    layout: 'div',
     loadNodes: null,
+    noDataClass: 'infinite-tree-no-data',
+    noDataText: 'No data',
     rowRenderer: defaultRowRenderer,
     selectable: true,
     shouldSelectNode: null
@@ -29,7 +33,7 @@ var tree = new InfiniteTree({
 ```
 
 #### data
-Type: `Object` or `Array` Default: []
+Type: `Object` or `Array` Default: <i>[]</i>
 
 ##### Since
 0.1.0
@@ -45,6 +49,19 @@ var tree = new InfiniteTree({
             children: [] // Optional
         }
     ]
+});
+```
+
+#### dragoverClass
+Type: `string` Default: <i>"dragover"</i>
+
+##### Since
+0.9.0
+
+##### Example
+```js
+var tree = new InfiniteTree({
+    dragoverClass: 'my-draggable-class'
 });
 ```
 
@@ -83,6 +100,20 @@ var tree = new InfiniteTree({
     el: document.querySelector('#tree')
 });
 ```
+
+#### layout
+Type: `string` Default: <i>"div"</i>
+
+##### Since
+0.9.0
+
+##### Example
+```js
+var tree = new InfiniteTree({
+    layout: 'table' // table layout
+});
+```
+
 #### loadNodes
 Type: `Function` Default: null
 
@@ -124,8 +155,20 @@ var tree = new InfiniteTree({
 });
 ```
 
+#### noDataClass
+Type: `string` Default: <i>"infinite-tree-no-data"</i>
+
+##### Since
+0.9.0
+
+#### noDataText
+Type: `string` Default: <i>"No data"</i>
+
+##### Since
+0.9.0
+
 #### rowRenderer
-Type: `Function` Default: [defaultRowRenderer](https://github.com/cheton/infinite-tree/blob/master/src/renderer.js)
+Type: `Function` Default: <i>[defaultRowRenderer](https://github.com/cheton/infinite-tree/blob/master/src/renderer.js)</i>
 
 A custom row renderer that returns a HTML string.
 
