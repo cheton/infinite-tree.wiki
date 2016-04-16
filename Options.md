@@ -114,8 +114,8 @@ var tree = new InfiniteTree({
     layout: 'div', // div layout
     rowRenderer: function(node, treeOptions) {
         return [
-            '<div aria-id="<node-id>" class="infinite-tree-item">'
-            'Row Text',
+            '<div aria-id="' + node.id + '" class="infinite-tree-item">'
+            node.name,
             '</div>'
         ].join('');
     }
@@ -128,9 +128,9 @@ var tree = new InfiniteTree({
     layout: 'table', // table layout
     rowRenderer: function(node, treeOptions) {
         return [
-            '<tr aria-id="<node-id>" class="infinite-tree-item">',
-            '<td>Column 1</td>',
-            '<td>Column 2</td>',
+            '<tr aria-id="' + node.id + '" class="infinite-tree-item">',
+            '<td>' + node.props.name + '</td>',
+            '<td>' + node.props.size + '</td>',
             '</tr>'
         ].join('');
     }
