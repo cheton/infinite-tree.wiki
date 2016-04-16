@@ -243,7 +243,7 @@ The node id attribute.
 var tree = new InfiniteTree({
     dataIdAttr: 'data-id',
     rowRenderer: function(node, treeOptions) {
-        return '<div id=" + treeOptions.dataIdAttr + ">' + node.name + '</div>';
+        return '<div ' + treeOptions.dataIdAttr + '="' + node.id + '">' + node.name + '</div>';
     }
 });
 ```
