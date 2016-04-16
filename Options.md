@@ -93,7 +93,7 @@ If you're not using the [defaultRowRenderer](https://github.com/cheton/infinite-
 #### droppableAttr
 Type: `string` Default: <i>"droppable"</i>
 
-Uses the attribute name to check if an element is droppable.
+An attribute name to check if an element is droppable.
 
 ##### Since
 1.0.0
