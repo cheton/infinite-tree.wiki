@@ -65,7 +65,7 @@ The dragover class name.
 ##### Example
 ```js
 var tree = new InfiniteTree({
-    dragoverClass: 'my-draggable-class'
+    dragoverClass: 'dragover'
 });
 ```
 
