@@ -91,7 +91,7 @@ If you're not using the [defaultRowRenderer](https://github.com/cheton/infinite-
 #### droppableAttr
 Type: `string` Default: <i>"droppable"</i>
 
-The attribute name to determine if an element is droppable.
+Uses the attribute name to check if an element is droppable.
 
 ##### Since
 1.0.0
@@ -125,6 +125,8 @@ var tree = new InfiniteTree({
 
 #### layout
 Type: `string` Default: <i>"div"</i>
+
+Uses <b>div</b> or <b>table</b> for layout in HTML.
 
 ##### Since
 0.9.0
