@@ -241,9 +241,9 @@ The node id attribute.
 ##### Examples
 ```js
 var tree = new InfiniteTree({
-    dataIdAttr: 'data-id',
+    nodeIdAttr: 'data-id',
     rowRenderer: function(node, treeOptions) {
-        return '<div ' + treeOptions.dataIdAttr + '="' + node.id + '">' + node.name + '</div>';
+        return '<div ' + treeOptions.nodeIdAttr + '="' + node.id + '">' + node.name + '</div>';
     }
 });
 ```
