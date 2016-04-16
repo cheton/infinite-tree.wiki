@@ -5,11 +5,13 @@ Below are the configuration options with their default values:
     data: [],
     dragoverClass: 'dragover',
     droppable: false,
+    droppableAttr: 'droppable',
     el: null,
     layout: 'div',
     loadNodes: null,
     noDataClass: 'infinite-tree-no-data',
     noDataText: 'No data',
+    nodeIdAttr: 'data-id',
     rowRenderer: defaultRowRenderer,
     selectable: true,
     shouldSelectNode: null
@@ -83,7 +85,27 @@ var tree = new InfiniteTree({
 
 If you're not using the [defaultRowRenderer](https://github.com/cheton/infinite-tree/blob/master/src/renderer.js), you have to add the attribute `droppable="true"` for a droppable tree item element in your [rowRenderer](https://github.com/cheton/infinite-tree/wiki/Options/#rowrenderer) function, like so:
 ```html
-<div aria-id="<node-id>" class="tree-item" droppable="true">...</div>
+<div data-id="<node-id>" class="infinite-tree-item" droppable="true">...</div>
+```
+
+#### droppableAttr
+Type: `string` Default: <i>"droppable"</i>
+
+The attribute name to determine if an element is droppable.
+
+##### Since
+1.0.0
+
+##### Examples
+```js
+var tree = new InfiniteTree({
+    el: document.querySelector('#tree'),
+    droppable: true,
+    droppableAttr: 'droppable',
+    rowRenderer: function(node, treeOptions) {
+        return '<div data-id="' + node.id + '" droppable="true" ...></div>';
+    }
+});
 ```
 
 #### el
@@ -204,6 +226,24 @@ var tree = new InfiniteTree({
 });
 ```
 
+#### nodeIdAttr
+Type: `string` Default: <i>"data-id"</i>
+
+The node id attribute.
+
+##### Since
+1.0.0
+
+##### Examples
+```js
+var tree = new InfiniteTree({
+    dataIdAttr: 'data-id',
+    rowRenderer: function(node, treeOptions) {
+        return '<div id=" + treeOptions.dataIdAttr + ">' + node.name + '</div>';
+    }
+});
+```
+
 #### rowRenderer
 Type: `Function` Default: <i>[defaultRowRenderer](https://github.com/cheton/infinite-tree/blob/master/src/renderer.js)</i>
 
@@ -217,7 +257,7 @@ A custom row renderer that returns a HTML string.
 2. treeOptions <i>(Object)</i>: The tree options.
 
 ##### Example
-An example of minimum setup is shown as below, the `aria-id` attribute is required.
+An example of minimum setup is shown as below, the node id attribute (e.g. `data-id`) is required.
 ```js
 var tree = new InfiniteTree({
     el: document.querySelector('#tree'),
@@ -225,10 +265,10 @@ var tree = new InfiniteTree({
         var state = node.state;
         // Check node state
         var html = [
-            '<div aria-id=' + JSON.stringify(node.id) + ' class="tree-item tree-selected" droppable="' + treeOptions.droppable + '">',
-            '   <div class="tree-node">',
-            '       <a class="tree-toggler tree-toggler-closed">►</a>',
-            '       <span class="tree-title">' + node.label + '</span>',
+            '<div data-id=' + JSON.stringify(node.id) + ' class="infinite-tree-item infinite-tree-selected" droppable="' + treeOptions.droppable + '">',
+            '   <div class="infinite-tree-node">',
+            '       <a class="infinite-tree-toggler infinite-tree-toggler-closed">►</a>',
+            '       <span class="infinite-tree-title">' + node.name + '</span>',
             '   </div>',
             '</div>',
             ''
