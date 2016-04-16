@@ -57,6 +57,8 @@ var tree = new InfiniteTree({
 #### dragoverClass
 Type: `string` Default: <i>"dragover"</i>
 
+The dragover class name.
+
 ##### Since
 0.9.0
 
@@ -132,7 +134,7 @@ Uses <b>div</b> or <b>table</b> for layout in HTML.
 0.9.0
 
 ##### Example
-Using <b>div</b> layout:
+Using <b>div</b> for layout in HTML:
 ```js
 var tree = new InfiniteTree({
     layout: 'div', // div layout
@@ -146,7 +148,7 @@ var tree = new InfiniteTree({
 });
 ```
 
-Using <b>table</b> layout:
+Using <b>table</b> for layout in HTML:
 ```js
 var tree = new InfiniteTree({
     layout: 'table', // table layout
