@@ -115,7 +115,7 @@ var tree = new InfiniteTree({
     rowRenderer: function(node, treeOptions) {
         return [
             '<div aria-id="' + node.id + '" class="infinite-tree-item">'
-            node.name,
+            '<span class="infinite-tree-title">' + node.name + '</span>',
             '</div>'
         ].join('');
     }
