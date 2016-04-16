@@ -108,9 +108,23 @@ Type: `string` Default: <i>"div"</i>
 0.9.0
 
 ##### Example
+Using <b>div</b> layout:
 ```js
 var tree = new InfiniteTree({
-    layout: 'table' // table layout
+    layout: 'div', // div layout
+    rowRenderer: function(node, treeOptions) {
+        return '<div aria-id="<node-id>" class="infinite-tree-item">Row Text</div>';
+    }
+});
+```
+
+Using <b>table</b> layout:
+```js
+var tree = new InfiniteTree({
+    layout: 'table', // table layout
+    rowRenderer: function(node, treeOptions) {
+        return '<tr aria-id="<node-id>" class="infinite-tree-item"><td>Column 1</td><td>Column 2</td></tr>';
+    }
 });
 ```
 
