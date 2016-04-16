@@ -113,7 +113,11 @@ Using <b>div</b> layout:
 var tree = new InfiniteTree({
     layout: 'div', // div layout
     rowRenderer: function(node, treeOptions) {
-        return '<div aria-id="<node-id>" class="infinite-tree-item">Row Text</div>';
+        return [
+            '<div aria-id="<node-id>" class="infinite-tree-item">'
+            'Row Text',
+            '</div>'
+        ].join('');
     }
 });
 ```
@@ -123,7 +127,12 @@ Using <b>table</b> layout:
 var tree = new InfiniteTree({
     layout: 'table', // table layout
     rowRenderer: function(node, treeOptions) {
-        return '<tr aria-id="<node-id>" class="infinite-tree-item"><td>Column 1</td><td>Column 2</td></tr>';
+        return [
+            '<tr aria-id="<node-id>" class="infinite-tree-item">',
+            '<td>Column 1</td>',
+            '<td>Column 2</td>',
+            '</tr>'
+        ].join('');
     }
 });
 ```
