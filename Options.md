@@ -3,9 +3,7 @@ Below are the configuration options with their default values:
 {
     autoOpen: false,
     data: [],
-    dragoverClass: 'dragover',
     droppable: false,
-    droppableAttr: 'droppable',
     el: null,
     layout: 'div',
     loadNodes: null,
@@ -53,58 +51,67 @@ var tree = new InfiniteTree({
 });
 ```
 
-#### dragoverClass
-Type: `string` Default: <i>"dragover"</i>
-
-The dragover class name.
-
-##### Since
-0.9.0
-
-##### Example
-```js
-var tree = new InfiniteTree({
-    dragoverClass: 'dragover'
-});
-```
-
 #### droppable
-Type: `boolean` Default: <i>false</i>
+Type: `boolean` or `Object` Default: <i>false</i>
 
 Makes tree nodes droppable.
 
 ##### Since
-0.6.0
+1.1.0
+
+##### Options
+
+###### hoverClass
+Type: `string` Default: <i>""</i>
+
+If specified, the class will be added to the droppable while an acceptable draggable is being hovered over the droppable.
+
+###### accept
+Type: `Function` Default: <i>true</i>
+
+Controls which draggable elements are accepted by the droppable.
+
+```js
+// @param {object} opts The options object.
+// @param {string} opts.type The event type: 'dragenter' or 'drop'.
+// @param {object} opts.draggableTarget The draggable target.
+// @param {object} [opts.droppableTarget] The droppable target.
+// @param {object} [opts.node] The Node object.
+// @return {boolean} The function must return true if the draggable should be accepted.
+accept: function(opts) {
+    return true;
+}
+```
+
+###### drop
+Type: `Function`
+
+Triggered when an accepted draggable is dropped on the droppable.
+
+```js
+// @param {object} opts The options object.
+// @param {object} opts.draggableTarget The draggable target.
+// @param {object} opts.droppableTarget The droppable target.
+// @param {object} opts.node The Node object.
+drop: function(opts) {
+}
+```
 
 ##### Example
 ```js
 var tree = new InfiniteTree({
     el: document.querySelector('#tree'),
-    droppable: true
-});
-```
-
-If you're not using the [defaultRowRenderer](https://github.com/cheton/infinite-tree/blob/master/src/renderer.js), you have to add the attribute `droppable="true"` for a droppable tree item element in your [rowRenderer](https://github.com/cheton/infinite-tree/wiki/Options/#rowrenderer) function, like so:
-```html
-<div data-id="<node-id>" class="infinite-tree-item" droppable="true">...</div>
-```
-
-#### droppableAttr
-Type: `string` Default: <i>"droppable"</i>
-
-An attribute name to check if an element is droppable.
-
-##### Since
-1.0.0
-
-##### Examples
-```js
-var tree = new InfiniteTree({
-    el: document.querySelector('#tree'),
-    droppable: true,
-    droppableAttr: 'droppable',
-    rowRenderer: function(node, treeOptions) {
-        return '<div data-id="' + node.id + '" droppable="true" ...></div>';
+    droppable: {
+        hoverClass: 'infinite-tree-drop-hover',
+        accept: function(opts) {
+            var node = opts.node;
+            return node.props.droppable;
+        },
+        drop: function(e, opts) {
+            var data = e.dataTransfer.getData('data');
+            var node = opts.node;
+            console.log('drop:', node, data);
+        }
     }
 });
 ```
