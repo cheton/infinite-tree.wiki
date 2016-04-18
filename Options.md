@@ -47,7 +47,6 @@ var tree = new InfiniteTree({
     data: [
         { // node
             id: '<unique-node-id>', // Required
-            label: 'Node Label', // Required
             children: [] // Optional
         }
     ]
