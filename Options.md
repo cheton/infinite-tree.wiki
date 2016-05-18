@@ -12,7 +12,8 @@ Below are the configuration options with their default values:
     nodeIdAttr: 'data-id',
     rowRenderer: defaultRowRenderer,
     selectable: true,
-    shouldSelectNode: null
+    shouldSelectNode: null,
+    togglerClass: 'infinite-tree-toggler'
 }
 ```
 
@@ -332,5 +333,18 @@ var tree = new InfiniteTree({
         }
         return true;
     }
+});
+```
+
+#### togglerClass
+Type: `string` Default: <i>"infinite-tree-toggler"</i>
+
+##### Since
+1.0.0
+
+##### Example
+```js
+var tree = new InfiniteTree({
+    togglerClass: 'infinite-tree-toggler'
 });
 ```
