@@ -1,5 +1,5 @@
 ### Index
-* [click]()
+* [click](https://github.com/cheton/infinite-tree/wiki/Events#click)
 * [closeNode](https://github.com/cheton/infinite-tree/wiki/Events#closenode)
 * [contentDidUpdate](https://github.com/cheton/infinite-tree/wiki/Events#contentdidupdate)
 * [contentWillUpdate](https://github.com/cheton/infinite-tree/wiki/Events#contentwillupdate)
