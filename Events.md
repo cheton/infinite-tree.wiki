@@ -1,4 +1,5 @@
 ### Index
+* [click]()
 * [closeNode](https://github.com/cheton/infinite-tree/wiki/Events#closenode)
 * [contentDidUpdate](https://github.com/cheton/infinite-tree/wiki/Events#contentdidupdate)
 * [contentWillUpdate](https://github.com/cheton/infinite-tree/wiki/Events#contentwillupdate)
@@ -7,6 +8,20 @@
 * [selectNode](https://github.com/cheton/infinite-tree/wiki/Events#selectnode)
 
 ***
+
+#### click
+The click event is fired on mouse click.
+
+##### Since 
+1.2.0
+
+##### Example
+```js
+tree.on('click', function(event) {
+    var target = event.target || event.srcElement;
+    console.log(target);
+});
+```
 
 #### closeNode
 Fired when a node is closed.
