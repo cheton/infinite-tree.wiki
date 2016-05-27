@@ -1,6 +1,8 @@
 ### Index
 * [click](https://github.com/cheton/infinite-tree/wiki/Events#click)
 * [closeNode](https://github.com/cheton/infinite-tree/wiki/Events#closenode)
+* [clusterDidChange](https://github.com/cheton/infinite-tree/wiki/Events#contentdidchange)
+* [clusterWillChange](https://github.com/cheton/infinite-tree/wiki/Events#contentwillchange)
 * [contentDidUpdate](https://github.com/cheton/infinite-tree/wiki/Events#contentdidupdate)
 * [contentWillUpdate](https://github.com/cheton/infinite-tree/wiki/Events#contentwillupdate)
 * [dropNode](https://github.com/cheton/infinite-tree/wiki/Events#dropnode)
@@ -34,6 +36,30 @@ Fired when a node is closed.
 tree.on('closeNode', function(node) {
     console.log(node);
     // → Node {}
+});
+```
+
+#### clusterDidChange
+Triggered when the clusters were changed.
+
+##### Since
+1.3.0
+
+##### Example
+```js
+tree.on('clusterDidChange', function() {
+});
+```
+
+#### clusterWillChange
+Triggered before updating clusters.
+
+##### Since
+1.3.0
+
+##### Example
+```js
+tree.on('clusterDidChange', function() {
 });
 ```
 
