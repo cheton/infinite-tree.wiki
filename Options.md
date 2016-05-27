@@ -73,13 +73,14 @@ Type: `Function` Default: <i>true</i>
 Controls which draggable elements are accepted by the droppable.
 
 ```js
-// @param {object} opts The options object.
-// @param {string} opts.type The event type: 'dragenter' or 'drop'.
-// @param {object} opts.draggableTarget The draggable target.
-// @param {object} [opts.droppableTarget] The droppable target.
-// @param {object} [opts.node] The Node object.
+// @param {object} event The event object.
+// @param {object} options The options object.
+// @param {string} options.type The event type: 'dragenter' or 'drop'.
+// @param {object} options.draggableTarget The draggable target.
+// @param {object} options.droppableTarget The droppable target.
+// @param {object} options.node The Node object.
 // @return {boolean} The function must return true if the draggable should be accepted.
-accept: function(opts) {
+accept: function(event, options) {
     return true;
 }
 ```
@@ -90,11 +91,12 @@ Type: `Function`
 Triggered when an accepted draggable is dropped on the droppable.
 
 ```js
-// @param {object} opts The options object.
-// @param {object} opts.draggableTarget The draggable target.
-// @param {object} opts.droppableTarget The droppable target.
-// @param {object} opts.node The Node object.
-drop: function(opts) {
+// @param {object} event The event object.
+// @param {object} options The options object.
+// @param {object} options.draggableTarget The draggable target.
+// @param {object} options.droppableTarget The droppable target.
+// @param {object} options.node The Node object.
+drop: function(event, options) {
 }
 ```
 
@@ -104,13 +106,13 @@ var tree = new InfiniteTree({
     el: document.querySelector('#tree'),
     droppable: {
         hoverClass: 'infinite-tree-drop-hover',
-        accept: function(opts) {
-            var node = opts.node;
-            return node.props.droppable;
+        accept: function(event, options) {
+            var node = options.node;
+            return node && node.props.droppable;
         },
-        drop: function(e, opts) {
-            var data = e.dataTransfer.getData('data');
-            var node = opts.node;
+        drop: function(event, options) {
+            var data = event.dataTransfer.getData('data');
+            var node = options.node;
             console.log('drop:', node, data);
         }
     }
