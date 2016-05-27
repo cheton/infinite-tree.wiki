@@ -59,7 +59,7 @@ Triggered before updating clusters.
 
 ##### Example
 ```js
-tree.on('clusterDidChange', function() {
+tree.on('clusterWillChange', function() {
 });
 ```
 
