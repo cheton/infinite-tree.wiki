@@ -65,11 +65,13 @@ Clears the tree.
 ```js
 ```
 
-#### closeNode(node)
+#### closeNode(node, [options])
 Closes a node to hide its children.
 
 ##### Arguments
 1. node <i>(Node)</i>: The Node object.
+2. [options={}] <i>(Object)</i>: The options object.
+3. [options.silent=false] <i>(boolean)</i>: Sets <i>true</i> to prevent "closeNode" event from being triggered.
 
 ##### Returns
 <i>(boolean)</i>: Returns <i>true</i> on success, <i>false</i> otherwise.
@@ -196,11 +198,13 @@ Loads data in the tree.
 ```js
 ```
 
-#### openNode(node)
+#### openNode(node, [options])
 Opens a node to display its children.
 
 ##### Arguments
 1. node <i>(Node)</i>: The Node object.
+2. [options={}] <i>(Object)</i>: The options object.
+3. [options.silent=false] <i>(boolean)</i>: Sets <i>true</i> to prevent "openNode" event from being triggered.
 
 ##### Returns
 <i>(boolean)</i>: Returns <i>true</i> on success, <i>false</i> otherwise.
@@ -260,11 +264,13 @@ Sets the current scroll position to this node.
 ```js
 ```
 
-#### selectNode(node)
+#### selectNode(node, [options])
 Selects a node.
 
 ##### Arguments
 1. node <i>(Node)</i>: The Node object. If <i>null<i> or <i>undefined<i>, deselects the current node.
+2. [options={}] <i>(Object)</i>: The options object.
+3. [options.silent=false] <i>(boolean)</i>: Sets <i>true</i> to prevent "selectNode" event from being triggered.
 
 ##### Returns
 <i>(boolean)</i>: Returns <i>true</i> on success, <i>false</i> otherwise.
@@ -273,11 +279,13 @@ Selects a node.
 ```js
 ```
 
-#### toggleNode(node)
+#### toggleNode(node, [options])
 Toggles a node to display or hide its children.
 
 ##### Arguments
 1. node <i>(Node)</i>: The Node object.
+2. [options={}] <i>(Object)</i>: The options object.
+3. [options.silent=false] <i>(boolean)</i>: Sets <i>true</i> to prevent "closeNode", "openNode", and "selectNode" events from being triggered.
 
 ##### Example
 ```js
