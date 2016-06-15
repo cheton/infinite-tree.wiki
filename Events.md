@@ -18,10 +18,39 @@ The click event is fired on mouse click.
 1.2.0
 
 ##### Example
+Event delegation: <sup>[[1](http://javascript.info/tutorial/event-delegation), [2](http://davidwalsh.name/event-delegate)]</sup>
 ```js
+var elementClass = require('element-class');
+
 tree.on('click', function(event) {
-    var target = event.target || event.srcElement;
+    var target = event.target || event.srcElement; // IE8
+
+    // Call event.stopPropagation() if you want to prevent the execution of
+    // default tree operations like selectNode, openNode, and closeNode.
+    event.stopPropagation();
+
+    // Check if the target element contains a specific class
+    if (!elementClass(target).has('my-specific-class')) {
+        return;
+    }
+
+    // do stuff with the target element.
     console.log(target);
+});
+```
+
+Event delegation with jQuery:
+```js
+var el = document.querySelector('#tree');
+var tree = new InfiniteTree(el, { /* options */ });
+
+$(tree.contentElement).on('click', 'your-event-selector', function(event) {
+    // Call event.stopPropagation() if you want to prevent the execution of
+    // default tree operations like selectNode, openNode, and closeNode.
+    event.stopPropagation();
+
+    // do stuff with the target element.
+    console.log(event.target);
 });
 ```
 
