@@ -20,8 +20,6 @@ The click event is fired on mouse click.
 ##### Example
 Event delegation: <sup>[[1](http://javascript.info/tutorial/event-delegation), [2](http://davidwalsh.name/event-delegate)]</sup>
 ```js
-var elementClass = require('element-class');
-
 tree.on('click', function(event) {
     var target = event.target || event.srcElement; // IE8
 
