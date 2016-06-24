@@ -29,8 +29,9 @@ tree.on('click', function(event) {
     // default tree operations like selectNode, openNode, and closeNode.
     event.stopPropagation();
 
-    // Check if the target element contains a specific class
-    if (!elementClass(target).has('my-specific-class')) {
+    // Matches the specified group of selectors.
+    var selectors = '.dropdown .btn';
+    if (!target.querySelector(selectors)) {
         return;
     }
 
@@ -44,7 +45,7 @@ Event delegation with jQuery:
 var el = document.querySelector('#tree');
 var tree = new InfiniteTree(el, { /* options */ });
 
-$(tree.contentElement).on('click', 'your-event-selector', function(event) {
+$(tree.contentElement).on('click', '.dropdown .btn', function(event) {
     // Call event.stopPropagation() if you want to prevent the execution of
     // default tree operations like selectNode, openNode, and closeNode.
     event.stopPropagation();
