@@ -5,6 +5,7 @@
 * [clusterWillChange](https://github.com/cheton/infinite-tree/wiki/Events#clusterwillchange)
 * [contentDidUpdate](https://github.com/cheton/infinite-tree/wiki/Events#contentdidupdate)
 * [contentWillUpdate](https://github.com/cheton/infinite-tree/wiki/Events#contentwillupdate)
+* [doubleClick](https://github.com/cheton/infinite-tree/wiki/Events#doubleClick)
 * [dropNode](https://github.com/cheton/infinite-tree/wiki/Events#dropnode)
 * [openNode](https://github.com/cheton/infinite-tree/wiki/Events#opennode)
 * [selectNode](https://github.com/cheton/infinite-tree/wiki/Events#selectnode)
@@ -22,6 +23,11 @@ Event delegation: <sup>[[1](http://javascript.info/tutorial/event-delegation), [
 ```js
 tree.on('click', function(event) {
     var target = event.target || event.srcElement; // IE8
+    var nodeTarget = target;
+
+    while (nodeTarget && nodeTarget.parentElement !== tree.contentElement) {
+        nodeTarget = nodeTarget.parentElement;
+    }
 
     // Call event.stopPropagation() if you want to prevent the execution of
     // default tree operations like selectNode, openNode, and closeNode.
@@ -29,7 +35,7 @@ tree.on('click', function(event) {
 
     // Matches the specified group of selectors.
     var selectors = '.dropdown .btn';
-    if (event.currentTarget.querySelector(selectors) !== target) {
+    if (nodeTarget.querySelector(selectors) !== target) {
         return;
     }
 
@@ -112,6 +118,18 @@ Triggered before updating the tree.
 ##### Example
 ```js
 tree.on('contentWillUpdate', function() {
+});
+```
+
+#### doubleClick
+Triggered when the mouse `dblclick` event is fired.
+
+##### Since 
+1.7.0
+
+##### Example
+```js
+tree.on('doubleClick', function(event) {
 });
 ```
 
