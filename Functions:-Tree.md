@@ -311,12 +311,14 @@ Updates the tree.
 ```js
 ```
 
-#### updateNode(node, data)
+#### updateNode(node, data, options)
 Updates the data of a node.
 
 ##### Arguments
 1. node <i>(Node)</i>: The Node object.
 2. data <i>(Object)</i>: The data object.
+3. [options={}] <i>(Object)</i>: The options object.
+4. [options.shallowRendering=false] <i>(boolean)</i>: Sets <i>true</i> to render only the node without expanded child nodes.
 
 ##### Example
 ```js
