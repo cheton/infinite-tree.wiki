@@ -22,7 +22,7 @@
 * [toggleNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#togglenodenode)
 * [toString](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#tostringnode)
 * [update](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#update)
-* [updateNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#updatenodenode-data)
+* [updateNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#updatenodenode-data-options)
 
 ***
 
@@ -311,7 +311,7 @@ Updates the tree.
 ```js
 ```
 
-#### updateNode(node, data, options)
+#### updateNode(node, data, [options])
 Updates the data of a node.
 
 ##### Arguments
