@@ -1,5 +1,5 @@
 ### Index
-* [contains](https://github.com/cheton/infinite-tree/wiki/Functions:-Node/#contains)
+* [contains](https://github.com/cheton/infinite-tree/wiki/Functions:-Node#containsnode)
 * [getChildAt](https://github.com/cheton/infinite-tree/wiki/Functions:-Node/#getchildatindex)
 * [getChildren](https://github.com/cheton/infinite-tree/wiki/Functions:-Node#getchildren)
 * [getFirstChild](https://github.com/cheton/infinite-tree/wiki/Functions:-Node#getfirstchild)
