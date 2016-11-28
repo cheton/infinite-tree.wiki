@@ -1,4 +1,5 @@
 ### Index
+* [contains](https://github.com/cheton/infinite-tree/wiki/Functions:-Node/#contains)
 * [getChildAt](https://github.com/cheton/infinite-tree/wiki/Functions:-Node/#getchildatindex)
 * [getChildren](https://github.com/cheton/infinite-tree/wiki/Functions:-Node#getchildren)
 * [getFirstChild](https://github.com/cheton/infinite-tree/wiki/Functions:-Node#getfirstchild)
@@ -10,6 +11,23 @@
 * [isLastChild](https://github.com/cheton/infinite-tree/wiki/Functions:-Node#islastchild)
 
 ***
+
+#### contains(node)
+Returns a boolean value indicating whether a node is a descendant of a given node or not.
+
+##### Arguments
+1. node <i>(Object)</i>: Specifies the node that may be contained by (a descendant of) a specified node.
+
+##### Returns
+<i>(boolean)</i>: Returns true if a node is a descendant of a specified node, otherwise false. A descendant can be a child, grandchild, great-grandchild, and so on.
+
+##### Example
+```js
+rootNode.contains(node);
+// → true
+node.contains(rootNode);
+// → false
+```
 
 #### getChildAt(index)
 Gets a child node at the specified index.
