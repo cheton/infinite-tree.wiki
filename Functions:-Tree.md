@@ -151,6 +151,15 @@ Gets an array of open nodes.
 ```js
 ```
 
+#### getSelectedIndex()
+
+##### Returns
+<i>(number)</i>: Returns the index of the selected node, or <i>-1</i> if not selected.
+
+##### Example
+```js
+```
+
 #### getSelectedNode()
 
 ##### Returns
@@ -270,7 +279,8 @@ Selects a node.
 ##### Arguments
 1. node <i>(Node)</i>: The Node object. If <i>null<i> or <i>undefined<i>, deselects the current node.
 2. [options={}] <i>(Object)</i>: The options object.
-3. [options.silent=false] <i>(boolean)</i>: Sets <i>true</i> to prevent "selectNode" event from being triggered.
+3. [options.autoScroll=true] <i>(boolean)</i>: Sets <i>true</i> to automatically scroll to the selected node. Defaults to <i>true</i>.
+4. [options.silent=false] <i>(boolean)</i>: Sets <i>true</i> to prevent "selectNode" event from being triggered. Defaults to <i>false</i>.
 
 ##### Returns
 <i>(boolean)</i>: Returns <i>true</i> on success, <i>false</i> otherwise.
