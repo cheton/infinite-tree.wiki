@@ -5,8 +5,10 @@
 * [clusterWillChange](https://github.com/cheton/infinite-tree/wiki/Events#clusterwillchange)
 * [contentDidUpdate](https://github.com/cheton/infinite-tree/wiki/Events#contentdidupdate)
 * [contentWillUpdate](https://github.com/cheton/infinite-tree/wiki/Events#contentwillupdate)
-* [doubleClick](https://github.com/cheton/infinite-tree/wiki/Events#doubleClick)
+* [doubleClick](https://github.com/cheton/infinite-tree/wiki/Events#doubleclick)
 * [dropNode](https://github.com/cheton/infinite-tree/wiki/Events#dropnode)
+* [keyDown](https://github.com/cheton/infinite-tree/wiki/Events#keydown)
+* [keyUp](https://github.com/cheton/infinite-tree/wiki/Events#keyup)
 * [openNode](https://github.com/cheton/infinite-tree/wiki/Events#opennode)
 * [selectNode](https://github.com/cheton/infinite-tree/wiki/Events#selectnode)
 
@@ -144,6 +146,47 @@ Fired when a draggable element is dropped on a node.
 tree.on('dropNode', function(node, evt) {
     var source = e.dataTransfer.getData('text');
     console.log('Dropped an element ' + source + ' to ' + node.label);
+});
+```
+
+#### keyDown
+Triggered when the `keydown` event is fired.
+
+##### Since
+1.8.0
+
+##### Example
+```js
+tree.on('keyDown', function(event) {
+    // Prevent the default scroll
+     event.preventDefault();
+
+     const node = tree.getSelectedNode();
+     const nodeIndex = tree.getSelectedIndex();
+
+     if (event.keyCode === 37) { // Left
+         tree.closeNode(node);
+     } else if (event.keyCode === 38) { // Up
+         const prevNode = tree.nodes[nodeIndex - 1] || node;
+         tree.selectNode(prevNode);
+     } else if (event.keyCode === 39) { // Right
+         tree.openNode(node);
+     } else if (event.keyCode === 40) { // Down
+         const nextNode = tree.nodes[nodeIndex + 1] || node;
+         tree.selectNode(nextNode);
+     }
+});
+```
+
+#### keyUp
+Triggered when the `keyup` event is fired.
+
+##### Since
+1.8.0
+
+##### Example
+```js
+tree.on('keyUp', function(event) {
 });
 ```
 
