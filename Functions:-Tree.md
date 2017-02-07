@@ -9,7 +9,7 @@
 * [getNodeById](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#getnodebyidid)
 * [getOpenNodes](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#getopennodes)
 * [getRootNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#getrootnode)
-* [getSelectedNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#getselectedindex)
+* [getSelectedIndex](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#getselectedindex)
 * [getSelectedNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#getselectednode)
 * [insertNodeAfter](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#insertnodeafternewnode-referencenode)
 * [insertNodeBefore](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#insertnodebeforenewnode-referencenode)
