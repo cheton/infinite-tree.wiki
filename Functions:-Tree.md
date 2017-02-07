@@ -19,7 +19,7 @@
 * [removeNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#removenodenode)
 * [scrollToNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#scrolltonodenode)
 * [scrollTop](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#scrolltopvalue)
-* [selectNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#selectnodenode)
+* [selectNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#selectnodenode-options)
 * [toggleNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#togglenodenode)
 * [toString](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#tostringnode)
 * [update](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#update)
