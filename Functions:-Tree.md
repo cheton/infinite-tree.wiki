@@ -14,12 +14,14 @@
 * [insertNodeAfter](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#insertnodeafternewnode-referencenode)
 * [insertNodeBefore](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#insertnodebeforenewnode-referencenode)
 * [loadData](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#loaddatadata)
+* [moveNodeTo](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#movenodeto)
 * [openNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#opennodenode)
 * [removeChildNodes](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#removechildnodesparentnode)
 * [removeNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#removenodenode)
 * [scrollToNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#scrolltonodenode)
 * [scrollTop](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#scrolltopvalue)
 * [selectNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#selectnodenode-options)
+* [swapNodes](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#swapnodes)
 * [toggleNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#togglenodenode)
 * [toString](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#tostringnode)
 * [update](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#update)
@@ -208,6 +210,21 @@ Loads data in the tree.
 ```js
 ```
 
+#### moveNodeTo(node, parentNode, [index]) 
+Moves a node from its current position to the new position.
+
+##### Arguments
+1. node <i>(Node)</i>: The Node object.
+2. parentNode <i>(Node)</i>: The Node object that defines the parent node.
+3. [index] <i>(number)</i>: The 0-based index of where to insert the child node.
+
+##### Returns
+<i>(boolean)</i>: Returns <i>true</i> on success, <i>false</i> otherwise.
+
+##### Example
+```js
+```
+
 #### openNode(node, [options])
 Opens a node to display its children.
 
@@ -282,6 +299,20 @@ Selects a node.
 2. [options={}] <i>(Object)</i>: The options object.
 3. [options.autoScroll=true] <i>(boolean)</i>: Sets <i>true</i> to automatically scroll to the selected node. Defaults to <i>true</i>.
 4. [options.silent=false] <i>(boolean)</i>: Sets <i>true</i> to prevent "selectNode" event from being triggered. Defaults to <i>false</i>.
+
+##### Returns
+<i>(boolean)</i>: Returns <i>true</i> on success, <i>false</i> otherwise.
+
+##### Example
+```js
+```
+
+#### swapNodes(node1, node2)
+Swaps two nodes.
+
+##### Arguments
+1. node1 <i>(Node)</i>: The Node object.
+2. node2 <i>(Node)</i>: The Node object.
 
 ##### Returns
 <i>(boolean)</i>: Returns <i>true</i> on success, <i>false</i> otherwise.
