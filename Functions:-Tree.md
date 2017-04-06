@@ -7,6 +7,7 @@
 * [flattenNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#flattennodenode)
 * [getChildNodes](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#getchildnodesparentnode)
 * [getNodeById](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#getnodebyidid)
+* [getNodeFromPoint](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#getnodefrompoint)
 * [getOpenNodes](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#getopennodes)
 * [getRootNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#getrootnode)
 * [getSelectedIndex](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#getselectedindex)
@@ -130,6 +131,20 @@ Gets a node by its unique id. This assumes that you have given the nodes in the 
 
 ##### Returns
 <i>(Node)</i>: Returns a Node object that matches the id, <i>null</i> otherwise.
+
+##### Example
+```js
+```
+
+#### getNodeFromPoint(x, y)
+Returns the node at the specified point. If the specified point is outside the visible bounds or either coordinate is negative, the result is null.
+
+##### Arguments
+1. x <i>(number)</i>: A horizontal position within the current viewport.
+2. y <i>(number)</i>: A vertical position within the current viewport.
+
+##### Returns
+<i>(Node)</i>: Returns a Node object under the given point.
 
 ##### Example
 ```js
