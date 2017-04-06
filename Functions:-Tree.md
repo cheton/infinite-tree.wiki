@@ -7,7 +7,7 @@
 * [flattenNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#flattennodenode)
 * [getChildNodes](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#getchildnodesparentnode)
 * [getNodeById](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#getnodebyidid)
-* [getNodeFromPoint](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#getnodefrompoint)
+* [getNodeFromPoint](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#getnodefrompointx-y)
 * [getOpenNodes](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#getopennodes)
 * [getRootNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#getrootnode)
 * [getSelectedIndex](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#getselectedindex)
