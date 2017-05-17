@@ -6,11 +6,13 @@
 * [contentDidUpdate](https://github.com/cheton/infinite-tree/wiki/Events#contentdidupdate)
 * [contentWillUpdate](https://github.com/cheton/infinite-tree/wiki/Events#contentwillupdate)
 * [doubleClick](https://github.com/cheton/infinite-tree/wiki/Events#doubleclick)
-* [dropNode](https://github.com/cheton/infinite-tree/wiki/Events#dropnode)
 * [keyDown](https://github.com/cheton/infinite-tree/wiki/Events#keydown)
 * [keyUp](https://github.com/cheton/infinite-tree/wiki/Events#keyup)
 * [openNode](https://github.com/cheton/infinite-tree/wiki/Events#opennode)
 * [selectNode](https://github.com/cheton/infinite-tree/wiki/Events#selectnode)
+* [willCloseNode](https://github.com/cheton/infinite-tree/wiki/Events#willclosenode)
+* [willOpenNode](https://github.com/cheton/infinite-tree/wiki/Events#willopennode)
+* [willSelectNode](https://github.com/cheton/infinite-tree/wiki/Events#willselectnode)
 
 ***
 
@@ -135,20 +137,6 @@ tree.on('doubleClick', function(event) {
 });
 ```
 
-#### dropNode
-Fired when a draggable element is dropped on a node.
-
-##### Since
-0.6.0
-
-##### Example
-```js
-tree.on('dropNode', function(node, evt) {
-    var source = e.dataTransfer.getData('text');
-    console.log('Dropped an element ' + source + ' to ' + node.label);
-});
-```
-
 #### keyDown
 Triggered when the `keydown` event is fired.
 
@@ -215,6 +203,49 @@ Fired when a node is selected or deselected.
 tree.on('selectNode', function(node) {
     console.log(node);
     // → Node {} (The selected node)
+    // → null (No nodes selected)
+});
+```
+
+#### willCloseNode
+Fired before closing a node.
+
+##### Since
+1.11.0
+
+##### Example
+```js
+tree.on('willCloseNode', function(node) {
+    console.log(node);
+    // → Node {}
+});
+```
+
+#### willOpenNode
+Fired before opening a node.
+
+##### Since
+1.11.0
+
+##### Example
+```js
+tree.on('willOpenNode', function(node) {
+    console.log(node);
+    // → Node {}
+});
+```
+
+#### willSelectNode
+Fired before selecting or deselecting a node.
+
+##### Since
+1.11.0
+
+##### Example
+```js
+tree.on('willSelectNode', function(node) {
+    console.log(node);
+    // → Node {}
     // → null (No nodes selected)
 });
 ```
