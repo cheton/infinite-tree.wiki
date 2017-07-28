@@ -3,6 +3,7 @@
 * [appendChildNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#appendchildnodenewnode-parentnode)
 * [clear](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#clear)
 * [closeNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#closenodenode)
+* [filter](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#filter)
 * [flattenChildNodes](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#flattenchildnodesparentnode)
 * [flattenNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#flattennodenode)
 * [getChildNodes](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#getchildnodesparentnode)
@@ -25,6 +26,7 @@
 * [swapNodes](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#swapnodes)
 * [toggleNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#togglenodenode)
 * [toString](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#tostringnode)
+* [unfilter](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#unfilter)
 * [update](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#update)
 * [updateNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#updatenodenode-data-options)
 
@@ -82,6 +84,44 @@ Closes a node to hide its children.
 
 ##### Example
 ```js
+```
+
+#### filter(predicate, [options])
+Filters nodes.
+
+##### Arguments
+1. predicate <i>(string|function)</i>: A keyword string, or a function to test each node of the tree. The function returns true to keep the node, false otherwise.
+2. [options={}] <i>(Object)</i>: The options object.
+3. [options.caseSensitive=false] <i>(boolean)</i>: Defaults to <i>false</i>. This option is only available for string.
+4. [options.exactMatch=false] <i>(boolean)</i>: Defaults to <i>false</i>. This option is only available for string.
+5. [options.filterPath='name'] <i>(string)</i>: Gets the value at path of Node object. Defaults to <i>'name'</i>. This option is only available for string.
+6. [options.filterAncestors=true] <i>(boolean)</i>: Defaults to <i>true</i>.
+7. [options.filterDescendants=true] <i>(boolean)</i>: Defaults to <i>true</i>.
+
+##### Example: filter by string
+```js
+const keyword = 'text-to-filter';
+const filterOptions = {
+    caseSensitive: false,
+    exactMatch: false,
+    filterPath: 'props.name', // Defaults to 'name'
+    filterAncestors: true,
+    filterDescendants: true
+};
+tree.filter(keyword, filterOptions);
+```
+
+##### Example: filter by function
+```js
+const keyword = 'text-to-filter';
+const filterOptions = {
+    filterAncestors: true,
+    filterDescendants: true
+};
+tree.filter(function(node) {
+    const name = node.name || '';
+    return name.toLowerCase().indexOf(keyword) >= 0;
+});
 ```
 
 #### flattenChildNodes(parentNode)
@@ -359,6 +399,14 @@ Serializes the current state of a node to a JSON string.
 
 ##### Example
 ```js
+```
+
+#### unfilter()
+Unfilter nodes.
+
+##### Example
+```js
+tree.unfilter();
 ```
 
 #### update()
