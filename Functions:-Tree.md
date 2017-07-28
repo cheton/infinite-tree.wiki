@@ -3,7 +3,7 @@
 * [appendChildNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#appendchildnodenewnode-parentnode)
 * [clear](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#clear)
 * [closeNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#closenodenode)
-* [filter](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#filter)
+* [filter](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#filterpredicate-options)
 * [flattenChildNodes](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#flattenchildnodesparentnode)
 * [flattenNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#flattennodenode)
 * [getChildNodes](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#getchildnodesparentnode)
@@ -90,11 +90,11 @@ Closes a node to hide its children.
 Filters nodes.
 
 ##### Arguments
-1. predicate <i>(string|function)</i>: A keyword string, or a function to test each node of the tree. The function returns true to keep the node, false otherwise.
+1. predicate <i>(string|function)</i>: A keyword string, or a function to test each node of the tree. The function returns <i>true</i> to keep the node, <i>false</i> otherwise.
 2. [options={}] <i>(Object)</i>: The options object.
-3. [options.caseSensitive=false] <i>(boolean)</i>: Defaults to <i>false</i>. This option is only available for string.
-4. [options.exactMatch=false] <i>(boolean)</i>: Defaults to <i>false</i>. This option is only available for string.
-5. [options.filterPath='name'] <i>(string)</i>: Gets the value at path of Node object. Defaults to <i>'name'</i>. This option is only available for string.
+3. [options.caseSensitive=false] <i>(boolean)</i>: Defaults to <i>false</i>. This option is only available for string comparison.
+4. [options.exactMatch=false] <i>(boolean)</i>: Defaults to <i>false</i>. This option is only available for string comparison.
+5. [options.filterPath='name'] <i>(string)</i>: Gets the value at path of Node object. Defaults to <i>'name'</i>. This option is only available for string comparison.
 6. [options.filterAncestors=true] <i>(boolean)</i>: Defaults to <i>true</i>.
 7. [options.filterDescendants=true] <i>(boolean)</i>: Defaults to <i>true</i>.
 
