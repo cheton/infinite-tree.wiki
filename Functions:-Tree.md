@@ -95,8 +95,8 @@ Filters nodes.
 3. [options.caseSensitive=false] <i>(boolean)</i>: Case sensitive string comparison. Defaults to false. This option is only available for string comparison.
 4. [options.exactMatch=false] <i>(boolean)</i>: Exact string matching. Defaults to false. This option is only available for string comparison.
 5. [options.filterPath='name'] <i>(string)</i>: Gets the value at path of Node object. Defaults to <i>'name'</i>. This option is only available for string comparison.
-6. [options.filterAncestors=true] <i>(boolean)</i>: Whether to include ancestor nodes. Defaults to <i>true</i>.
-7. [options.filterDescendants=true] <i>(boolean)</i>: Whether to include descendant nodes. Defaults to <i>true</i>.
+6. [options.includeAncestors=true] <i>(boolean)</i>: Whether to include ancestor nodes. Defaults to <i>true</i>.
+7. [options.includeDescendants=true] <i>(boolean)</i>: Whether to include descendant nodes. Defaults to <i>true</i>.
 
 ##### Example: filter by string
 ```js
