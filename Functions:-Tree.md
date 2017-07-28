@@ -92,11 +92,11 @@ Filters nodes.
 ##### Arguments
 1. predicate <i>(string|function)</i>: A keyword string, or a function to test each node of the tree. The function returns <i>true</i> to keep the node, <i>false</i> otherwise.
 2. [options={}] <i>(Object)</i>: The options object.
-3. [options.caseSensitive=false] <i>(boolean)</i>: Defaults to <i>false</i>. This option is only available for string comparison.
-4. [options.exactMatch=false] <i>(boolean)</i>: Defaults to <i>false</i>. This option is only available for string comparison.
+3. [options.caseSensitive=false] <i>(boolean)</i>: Case sensitive string comparison. Defaults to false. This option is only available for string comparison.
+4. [options.exactMatch=false] <i>(boolean)</i>: Exact string matching. Defaults to false. This option is only available for string comparison.
 5. [options.filterPath='name'] <i>(string)</i>: Gets the value at path of Node object. Defaults to <i>'name'</i>. This option is only available for string comparison.
-6. [options.filterAncestors=true] <i>(boolean)</i>: Defaults to <i>true</i>.
-7. [options.filterDescendants=true] <i>(boolean)</i>: Defaults to <i>true</i>.
+6. [options.filterAncestors=true] <i>(boolean)</i>: Whether to include ancestor nodes. Defaults to <i>true</i>.
+7. [options.filterDescendants=true] <i>(boolean)</i>: Whether to include descendant nodes. Defaults to <i>true</i>.
 
 ##### Example: filter by string
 ```js
@@ -105,8 +105,8 @@ const filterOptions = {
     caseSensitive: false,
     exactMatch: false,
     filterPath: 'props.name', // Defaults to 'name'
-    filterAncestors: true,
-    filterDescendants: true
+    includeAncestors: true,
+    includeDescendants: true
 };
 tree.filter(keyword, filterOptions);
 ```
@@ -115,8 +115,8 @@ tree.filter(keyword, filterOptions);
 ```js
 const keyword = 'text-to-filter';
 const filterOptions = {
-    filterAncestors: true,
-    filterDescendants: true
+    includeAncestors: true,
+    includeDescendants: true
 };
 tree.filter(function(node) {
     const name = node.name || '';
