@@ -87,10 +87,10 @@ Closes a node to hide its children.
 ```
 
 #### filter(predicate, [options])
-Filters nodes.
+Filters nodes. Use a string or a function to test each node of the tree. Otherwise, it will render nothing after filtering (e.g. `tree.filter()`, `tree.filter(null)`, `tree.flter(0)`, `tree.filter({})`, etc.).
 
 ##### Arguments
-1. predicate <i>(string|function)</i>: A keyword string, or a function to test each node of the tree. The function returns <i>true</i> to keep the node, <i>false</i> otherwise.
+1. predicate <i>(string|function)</i>: A keyword string, or a function to test each node of the tree. If the predicate is an empty string, all nodes will be filtered. If the predicate is a function, returns <i>true</i> to keep the node, <i>false</i> otherwise.
 2. [options={}] <i>(Object)</i>: The options object.
 3. [options.caseSensitive=false] <i>(boolean)</i>: Case sensitive string comparison. Defaults to false. This option is only available for string comparison.
 4. [options.exactMatch=false] <i>(boolean)</i>: Exact string matching. Defaults to false. This option is only available for string comparison.
@@ -98,7 +98,7 @@ Filters nodes.
 6. [options.includeAncestors=true] <i>(boolean)</i>: Whether to include ancestor nodes. Defaults to <i>true</i>.
 7. [options.includeDescendants=true] <i>(boolean)</i>: Whether to include descendant nodes. Defaults to <i>true</i>.
 
-##### Example: filter by string
+##### Example #1: Filter by string
 ```js
 const keyword = 'text-to-filter';
 const filterOptions = {
@@ -111,7 +111,7 @@ const filterOptions = {
 tree.filter(keyword, filterOptions);
 ```
 
-##### Example: filter by function
+##### Example #2: Filter by function
 ```js
 const keyword = 'text-to-filter';
 const filterOptions = {
