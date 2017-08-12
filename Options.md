@@ -182,7 +182,7 @@ Loads nodes on demand.
 
 ##### Arguments
 1. parentNode <i>(Node)</i>: The Node object that defines the parent node.
-2. next <i>(Function)</i>: An "error-first" callback. The first `err` argument is an error object. The second `nodes` argument is an array of node objects. The third `done` argument is a complete callback. If no error occurred, `err` should be set to <i>null</i>.
+2. next <i>(Function)</i>: An "error-first" callback. The first parameter is an error object, the second parameter is an array of node objects, and the third optional parameter is a complete callback. If no error occurred, the first parameter should be set to <i>null</i>.
 
 ##### Example
 ```js
