@@ -182,7 +182,7 @@ Loads nodes on demand.
 
 ##### Arguments
 1. parentNode <i>(Node)</i>: The Node object that defines the parent node.
-2. done <i>(Function)</i>: An "error-first" callback. The first `err` argument of the callback is an error object. The second `nodes` argument of the callback is an array of node objects. If no error occurred, `err` should be set to <i>null</i>.
+2. next <i>(Function)</i>: An "error-first" callback. The first `err` argument is an error object. The second `nodes` argument is an array of node objects. The third `done` argument is a complete callback. If no error occurred, `err` should be set to <i>null</i>.
 
 ##### Example
 ```js
@@ -195,7 +195,7 @@ var tree = new InfiniteTree({
             loadOnDemand: true // Set loadOnDemand to true if you want to load child nodes on demand
         }
     ],
-    loadNodes: function(parentNode, done) {
+    loadNodes: function(parentNode, next) {
         var nodes = [
             {
                 id: 'node1',
@@ -207,7 +207,9 @@ var tree = new InfiniteTree({
             }
         ];
         setTimeout(function() {
-            done(null, nodes);
+            next(null, nodes, function() {
+                // Completed
+            });
         }, 1000);
     }
 });
