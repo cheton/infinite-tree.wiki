@@ -70,7 +70,7 @@ Checks or unchecks the node.
 
 ##### Arguments
 1. node <i>(Node)</i>: The Node object.
-2. [checked] <i>(boolean)</i>: Whether to check or uncheck the node. If not specified, it will toggle between checked and unchecked state. The checked state is <i>true</i> when the indeterminate state is <i>true</i>.
+2. [checked] <i>(boolean)</i>: Whether to check or uncheck the node. If not specified, it will toggle between checked and unchecked state.
 
 ##### Returns
 <i>(boolean)</i>: Returns <i>true</i> on success, <i>false</i> otherwise.
