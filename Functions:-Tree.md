@@ -1,7 +1,7 @@
 ### Index
 * [addChildNodes](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#addchildnodesnewnodes-index-parentnode)
 * [appendChildNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#appendchildnodenewnode-parentnode)
-* [checkNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#checknode)
+* [checkNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#checknodenode-checked)
 * [clear](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#clear)
 * [closeNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#closenodenode)
 * [filter](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#filterpredicate-options)
