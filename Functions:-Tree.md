@@ -1,6 +1,7 @@
 ### Index
 * [addChildNodes](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#addchildnodesnewnodes-index-parentnode)
 * [appendChildNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#appendchildnodenewnode-parentnode)
+* [checkNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#checknode)
 * [clear](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#clear)
 * [closeNode](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#closenodenode)
 * [filter](https://github.com/cheton/infinite-tree/wiki/Functions:-Tree#filterpredicate-options)
@@ -62,6 +63,30 @@ Adds a new child node to the end of the list of children of a specified parent n
 
 ##### Example
 ```js
+```
+
+#### checkNode(node, [checked])
+Checks or unchecks the node.
+
+##### Arguments
+1. node <i>(Node)</i>: The Node object.
+2. [checked] <i>(boolean)</i>: Whether to check or uncheck the node. If not specified, it will toggle between checked and unchecked state. The checked state is <i>true</i> when the indeterminate state is <i>true</i>.
+
+##### Returns
+<i>(boolean)</i>: Returns <i>true</i> on success, <i>false</i> otherwise.
+
+##### Node State
+state.checked | state.indeterminate | description
+:------------ | :------------------ | :----------
+false         | false               | The node and all of its children are unchecked.
+true          | false               | The node and all of its children are checked.
+true          | true                | The node will appear as indeterminate when the node is checked and some (but not all) of its children are checked.
+
+##### Example
+```js
+tree.checkNode(node);// toggle checked and unchecked state
+tree.checkNode(node, true); // checked=true, indeterminate=false
+tree.checkNode(node, false); // checked=false, indeterminate=false
 ```
 
 #### clear()
