@@ -6,6 +6,7 @@ Below are the configuration options with their default values:
     droppable: false,
     el: null,
     layout: 'div',
+    shouldLoadNodes: null,
     loadNodes: null,
     noDataClass: 'infinite-tree-no-data',
     noDataText: 'No data',
@@ -168,6 +169,51 @@ var tree = new InfiniteTree({
             '<td>' + node.props.size + '</td>',
             '</tr>'
         ].join('');
+    }
+});
+```
+
+#### shouldLoadNodes
+Type: `Function` Default: null
+
+A custom function to determine whether to load nodes on demand.
+
+##### Since
+1.16.0
+
+##### Arguments
+1. parentNode <i>(Node)</i>: The Node object that defines the parent node.
+
+##### Example
+```js
+var tree = new InfiniteTree({
+    el: document.querySelector('#tree'),
+    data: [
+        { // node
+            id: '<unique-node-id>', // Required
+            name: 'Node 0',
+            loadNodes: true
+        }
+    ],
+    shouldLoadNodes: function(parentNode) {
+        return !parentNode.hasChildren() && parentNode.loadNodes;
+    },
+    loadNodes: function(parentNode, next) {
+        var nodes = [
+            {
+                id: 'node1',
+                name: 'Node 1'
+            },
+            {
+                id: 'node2',
+                name: 'Node 2'
+            }
+        ];
+        setTimeout(function() {
+            next(null, nodes, function() {
+                // Completed
+            });
+        }, 1000);
     }
 });
 ```
